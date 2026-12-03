@@ -1,0 +1,11 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Platform artifacts
+__pycache__/
+*.pyc
+*.spthy.out
